@@ -13,6 +13,8 @@ shifts it recommended were wrong. The real error was 32.5%.**
   gain, against 65% if it always acted on its best guess.
 - **Where it failed.** With hidden demand, the same thresholds let through 24.5% and 19.7% wrong
   moves. With a confident wrong prior, the Bayesian model was wrong 28.3% of the time.
+  
+**[Open the live app](https://overlap-confidence.streamlit.app)**
 
 **Read more:** [one-page PDF](report/one_page.pdf) · [notebook 1, the data](notebooks/01_data_and_curves.ipynb) · [notebook 2, one company](notebooks/02_two_models_one_company.ipynb) · [notebook 3, the results](notebooks/03_reading_the_results.ipynb) · [run the app](#run-it-yourself)
 
