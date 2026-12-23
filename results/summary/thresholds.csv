@@ -1,0 +1,13 @@
+model,overlap,companies,tau,moves,wrong,upper_limit
+regression,0,300,0.95,206,13,0.0984612
+regression,0.5,300,0.995,70,1,0.0659839
+regression,0.8,300,inf,0,0,
+regression,0.95,300,inf,0,0,
+bayes,0,300,0.9,202,12,0.0944746
+bayes,0.5,300,0.95,106,5,0.096618
+bayes,0.8,300,inf,0,0,
+bayes,0.95,300,inf,0,0,
+regression_true_curves,0,300,0.95,198,10,0.0841619
+regression_true_curves,0.5,300,0.975,139,7,0.0925059
+regression_true_curves,0.8,300,inf,0,0,
+regression_true_curves,0.95,300,inf,0,0,

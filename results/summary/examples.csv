@@ -1,0 +1,721 @@
+overlap,dataset,model,from,to,p_gain,mean_gain,p_worth,true_gain,verdict_naive,verdict_tuned
+0,0,regression,reps,email,0.390585,-0.949221,0.284268,-2.58442,Hold,Hold
+0,0,regression,reps,webinars,0.58624,0.716796,0.465697,1.74698,Test first,Test first
+0,0,regression,reps,congresses,0.306792,-0.870097,0.139264,-2.38781,Hold,Hold
+0,0,regression,reps,display,0.997617,8.45377,0.993719,3.5423,Move,Move
+0,0,regression,email,reps,0.538874,0.483295,0.458449,1.71631,Test first,Test first
+0,0,regression,email,webinars,0.588101,1.33606,0.522333,3.96127,Test first,Test first
+0,0,regression,email,congresses,0.479652,-0.250835,0.399583,-0.173524,Test first,Test first
+0,0,regression,email,display,0.942024,9.07303,0.919235,5.75659,Move,Test first
+0,0,regression,webinars,reps,0.340597,-1.73431,0.258671,-3.2437,Hold,Hold
+0,0,regression,webinars,email,0.317827,-2.54756,0.254779,-5.33014,Hold,Hold
+0,0,regression,webinars,congresses,0.273311,-2.46844,0.198626,-5.13353,Hold,Hold
+0,0,regression,webinars,display,0.919582,6.85542,0.884696,0.796581,Move,Test first
+0,0,regression,congresses,reps,0.611186,0.545285,0.406905,1.48665,Test first,Test first
+0,0,regression,congresses,email,0.469203,-0.267969,0.357345,-0.59978,Test first,Test first
+0,0,regression,congresses,webinars,0.663441,1.39805,0.547817,3.73162,Test first,Test first
+0,0,regression,congresses,display,0.998609,9.13502,0.996227,5.52694,Move,Move
+0,0,regression,display,reps,0.000657952,-11.4935,0.000249555,-5.80645,Hold,Hold
+0,0,regression,display,email,0.00519645,-12.3068,0.00284111,-7.89288,Hold,Hold
+0,0,regression,display,webinars,0.00950225,-10.6408,0.00521505,-3.56149,Hold,Hold
+0,0,regression,display,congresses,0.000210322,-12.2277,7.17669e-05,-7.69628,Hold,Hold
+0,1,regression,reps,email,0.907673,3.95768,0.839566,1.64607,Move,Test first
+0,1,regression,reps,webinars,0.244831,-1.43389,0.120826,-1.51344,Hold,Hold
+0,1,regression,reps,congresses,0.916445,2.98494,0.821309,1.59491,Move,Test first
+0,1,regression,reps,display,0.623441,0.842536,0.476558,-1.15512,Test first,Test first
+0,1,regression,email,reps,0.0442857,-7.06399,0.0261173,-7.53761,Hold,Hold
+0,1,regression,email,webinars,0.0287076,-8.29941,0.0167601,-8.9361,Hold,Hold
+0,1,regression,email,congresses,0.209271,-3.88058,0.154634,-5.82776,Hold,Hold
+0,1,regression,email,display,0.0976807,-6.02298,0.0657341,-8.57779,Hold,Hold
+0,1,regression,webinars,reps,0.630517,0.862421,0.478799,-0.0331456,Test first,Test first
+0,1,regression,webinars,email,0.916921,5.01857,0.866509,1.72787,Move,Test first
+0,1,regression,webinars,congresses,0.91475,4.04583,0.849257,1.67671,Move,Test first
+0,1,regression,webinars,display,0.713582,1.90343,0.605553,-1.07332,Test first,Test first
+0,1,regression,congresses,reps,0.0280915,-4.45627,0.00987579,-2.32625,Hold,Hold
+0,1,regression,congresses,email,0.468447,-0.300119,0.365831,-0.565238,Test first,Test first
+0,1,regression,congresses,webinars,0.0137401,-5.69169,0.00488374,-3.72474,Hold,Hold
+0,1,regression,congresses,display,0.101692,-3.41526,0.0503571,-3.36643,Hold,Hold
+0,1,regression,display,reps,0.265604,-1.98379,0.173349,0.555379,Hold,Hold
+0,1,regression,display,email,0.708073,2.17236,0.616278,2.3164,Test first,Test first
+0,1,regression,display,webinars,0.171001,-3.21921,0.106745,-0.843111,Hold,Hold
+0,1,regression,display,congresses,0.65298,1.19963,0.526103,2.26523,Test first,Test first
+0,2,regression,reps,email,0.167161,-3.08117,0.100754,-1.30944,Hold,Hold
+0,2,regression,reps,webinars,0.0881826,-2.54416,0.0301886,-3.10869,Hold,Hold
+0,2,regression,reps,congresses,0.220087,-1.54846,0.102361,-2.14226,Hold,Hold
+0,2,regression,reps,display,0.82969,2.45877,0.714282,1.7759,Test first,Test first
+0,2,regression,email,reps,0.683566,2.16914,0.60162,-0.853488,Test first,Test first
+0,2,regression,email,webinars,0.498024,-0.0246788,0.418516,-3.72993,Test first,Test first
+0,2,regression,email,congresses,0.577433,0.971017,0.497674,-2.7635,Test first,Test first
+0,2,regression,email,display,0.817331,4.97825,0.765395,1.15467,Test first,Test first
+0,2,regression,webinars,reps,0.725719,1.54021,0.583372,1.99612,Test first,Test first
+0,2,regression,webinars,email,0.38851,-1.19062,0.301217,0.918935,Hold,Hold
+0,2,regression,webinars,congresses,0.539378,0.342089,0.424603,0.086115,Test first,Test first
+0,2,regression,webinars,display,0.88274,4.34932,0.82026,4.00428,Test first,Test first
+0,2,regression,congresses,reps,0.598755,0.549015,0.418602,0.896054,Test first,Test first
+0,2,regression,congresses,email,0.281688,-2.18181,0.199855,-0.181134,Hold,Hold
+0,2,regression,congresses,webinars,0.289718,-1.6448,0.18662,-1.98039,Hold,Hold
+0,2,regression,congresses,display,0.92147,3.35813,0.840219,2.90421,Move,Test first
+0,2,regression,display,reps,0.0607294,-4.75181,0.0306667,-3.37253,Hold,Hold
+0,2,regression,display,email,0.0530026,-7.48263,0.0336144,-4.44972,Hold,Hold
+0,2,regression,display,webinars,0.0237066,-6.94563,0.0118045,-6.24898,Hold,Hold
+0,2,regression,display,congresses,0.0148359,-5.94993,0.0056608,-5.28254,Hold,Hold
+0.5,0,regression,reps,email,0.534633,0.394677,0.446974,-2.58442,Test first,Test first
+0.5,0,regression,reps,webinars,0.52131,0.259996,0.439553,1.74698,Test first,Test first
+0.5,0,regression,reps,congresses,0.48742,-0.0720909,0.319587,-2.38781,Hold,Hold
+0.5,0,regression,reps,display,0.995554,10.7965,0.991312,3.5423,Move,Move
+0.5,0,regression,email,reps,0.417611,-1.34319,0.358371,1.71631,Test first,Test first
+0.5,0,regression,email,webinars,0.456212,-0.966573,0.411475,3.96127,Test first,Test first
+0.5,0,regression,email,congresses,0.422988,-1.29866,0.365502,-0.173524,Test first,Test first
+0.5,0,regression,email,display,0.890729,9.56992,0.864856,5.75659,Test first,Test first
+0.5,0,regression,webinars,reps,0.435281,-1.00199,0.372394,-3.2437,Test first,Test first
+0.5,0,regression,webinars,email,0.476078,-0.490698,0.427688,-5.33014,Test first,Test first
+0.5,0,regression,webinars,congresses,0.437342,-0.957466,0.37358,-5.13353,Test first,Test first
+0.5,0,regression,webinars,display,0.923528,9.91111,0.900754,0.796581,Move,Test first
+0.5,0,regression,congresses,reps,0.441343,-0.364501,0.290427,1.48665,Hold,Hold
+0.5,0,regression,congresses,email,0.512004,0.146794,0.430575,-0.59978,Test first,Test first
+0.5,0,regression,congresses,webinars,0.500976,0.0121128,0.420916,3.73162,Test first,Test first
+0.5,0,regression,congresses,display,0.994867,10.5486,0.990045,5.52694,Move,Test first
+0.5,0,regression,display,reps,0.00165564,-14.4201,0.000860684,-5.80645,Hold,Hold
+0.5,0,regression,display,email,0.0181699,-13.9088,0.0125084,-7.89288,Hold,Hold
+0.5,0,regression,display,webinars,0.0143928,-14.0435,0.00965894,-3.56149,Hold,Hold
+0.5,0,regression,display,congresses,0.00121489,-14.3756,0.000606569,-7.69628,Hold,Hold
+0.5,1,regression,reps,email,0.728644,2.56162,0.644768,1.64607,Test first,Test first
+0.5,1,regression,reps,webinars,0.336732,-1.25809,0.224871,-1.51344,Hold,Hold
+0.5,1,regression,reps,congresses,0.90276,3.92095,0.833419,1.59491,Move,Test first
+0.5,1,regression,reps,display,0.552162,0.507085,0.449288,-1.15512,Test first,Test first
+0.5,1,regression,email,reps,0.164289,-5.60291,0.124942,-7.53761,Hold,Hold
+0.5,1,regression,email,webinars,0.138295,-6.5763,0.105169,-8.9361,Hold,Hold
+0.5,1,regression,email,congresses,0.415267,-1.39725,0.35676,-5.82776,Test first,Test first
+0.5,1,regression,email,display,0.228975,-4.81112,0.185095,-8.57779,Hold,Hold
+0.5,1,regression,webinars,reps,0.515817,0.143994,0.406819,-0.0331456,Test first,Test first
+0.5,1,regression,webinars,email,0.722603,2.99032,0.652922,1.72787,Test first,Test first
+0.5,1,regression,webinars,congresses,0.864682,4.34965,0.802073,1.67671,Test first,Test first
+0.5,1,regression,webinars,display,0.577516,0.935786,0.494647,-1.07332,Test first,Test first
+0.5,1,regression,congresses,reps,0.0370322,-5.94699,0.0186481,-2.32625,Hold,Hold
+0.5,1,regression,congresses,email,0.279005,-3.10066,0.21935,-0.565238,Hold,Hold
+0.5,1,regression,congresses,webinars,0.0275107,-6.92038,0.014198,-3.72474,Hold,Hold
+0.5,1,regression,congresses,display,0.0865924,-5.1552,0.0521784,-3.36643,Hold,Hold
+0.5,1,regression,display,reps,0.334063,-1.94312,0.258138,0.555379,Hold,Hold
+0.5,1,regression,display,email,0.563914,0.903209,0.493121,2.3164,Test first,Test first
+0.5,1,regression,display,webinars,0.273346,-2.91651,0.209262,-0.843111,Hold,Hold
+0.5,1,regression,display,congresses,0.705469,2.26254,0.618499,2.26523,Test first,Test first
+0.5,2,regression,reps,email,0.199341,-3.8922,0.144555,-1.30944,Hold,Hold
+0.5,2,regression,reps,webinars,0.0984913,-3.27586,0.0464076,-3.10869,Hold,Hold
+0.5,2,regression,reps,congresses,0.388256,-0.754646,0.254746,-2.14226,Hold,Hold
+0.5,2,regression,reps,display,0.776398,2.75902,0.686117,1.7759,Test first,Test first
+0.5,2,regression,email,reps,0.713731,3.60184,0.658271,-0.853488,Test first,Test first
+0.5,2,regression,email,webinars,0.53462,0.637906,0.480332,-3.72993,Test first,Test first
+0.5,2,regression,email,congresses,0.67904,3.15912,0.624712,-2.7635,Test first,Test first
+0.5,2,regression,email,display,0.801845,6.67278,0.764655,1.15467,Test first,Test first
+0.5,2,regression,webinars,reps,0.790533,2.75436,0.696779,1.99612,Test first,Test first
+0.5,2,regression,webinars,email,0.448282,-0.825916,0.386913,0.918935,Test first,Test first
+0.5,2,regression,webinars,congresses,0.695438,2.31164,0.614175,0.086115,Test first,Test first
+0.5,2,regression,webinars,display,0.883108,5.8253,0.838182,4.00428,Test first,Test first
+0.5,2,regression,congresses,reps,0.461407,-0.28146,0.329609,0.896054,Hold,Hold
+0.5,2,regression,congresses,email,0.230031,-3.86173,0.176304,-0.181134,Hold,Hold
+0.5,2,regression,congresses,webinars,0.202452,-3.2454,0.13816,-1.98039,Hold,Hold
+0.5,2,regression,congresses,display,0.799736,2.78948,0.705292,2.90421,Test first,Test first
+0.5,2,regression,display,reps,0.125276,-4.96398,0.0839297,-3.37253,Hold,Hold
+0.5,2,regression,display,email,0.103867,-8.54425,0.0798124,-4.44972,Hold,Hold
+0.5,2,regression,display,webinars,0.0485545,-7.92791,0.0310218,-6.24898,Hold,Hold
+0.5,2,regression,display,congresses,0.080212,-5.4067,0.0483535,-5.28254,Hold,Hold
+0.8,0,regression,reps,email,0.607487,1.90761,0.551635,-2.58442,Test first,Test first
+0.8,0,regression,reps,webinars,0.472899,-0.520446,0.421287,1.74698,Test first,Test first
+0.8,0,regression,reps,congresses,0.666069,1.47094,0.554649,-2.38781,Test first,Test first
+0.8,0,regression,reps,display,0.990946,15.1714,0.986456,3.5423,Move,Test first
+0.8,0,regression,email,reps,0.38447,-2.89231,0.346318,1.71631,Test first,Test first
+0.8,0,regression,email,webinars,0.401437,-3.39479,0.373295,3.96127,Test first,Test first
+0.8,0,regression,email,congresses,0.445343,-1.4034,0.406967,-0.173524,Test first,Test first
+0.8,0,regression,email,display,0.848819,12.2971,0.828378,5.75659,Test first,Test first
+0.8,0,regression,webinars,reps,0.525097,0.612641,0.484125,-3.2437,Test first,Test first
+0.8,0,regression,webinars,email,0.578158,2.53821,0.547561,-5.33014,Test first,Test first
+0.8,0,regression,webinars,congresses,0.586432,2.10155,0.545568,-5.13353,Test first,Test first
+0.8,0,regression,webinars,display,0.9254,15.802,0.91176,0.796581,Move,Test first
+0.8,0,regression,congresses,reps,0.304426,-1.88553,0.21692,1.48665,Hold,Hold
+0.8,0,regression,congresses,email,0.502122,0.04004,0.449268,-0.59978,Test first,Test first
+0.8,0,regression,congresses,webinars,0.379303,-2.38801,0.331444,3.73162,Hold,Hold
+0.8,0,regression,congresses,display,0.98245,13.3039,0.974466,5.52694,Move,Test first
+0.8,0,regression,display,reps,0.00516266,-19.602,0.00354601,-5.80645,Hold,Hold
+0.8,0,regression,display,email,0.0431645,-17.6764,0.0350647,-7.89288,Hold,Hold
+0.8,0,regression,display,webinars,0.0229969,-20.1044,0.0181622,-3.56149,Hold,Hold
+0.8,0,regression,display,congresses,0.00673773,-18.1131,0.00460233,-7.69628,Hold,Hold
+0.8,1,regression,reps,email,0.653291,2.61319,0.596153,1.64607,Test first,Test first
+0.8,1,regression,reps,webinars,0.365933,-1.5843,0.288171,-1.51344,Hold,Hold
+0.8,1,regression,reps,congresses,0.911491,6.21389,0.871555,1.59491,Move,Test first
+0.8,1,regression,reps,display,0.536196,0.549776,0.470345,-1.15512,Test first,Test first
+0.8,1,regression,email,reps,0.274586,-5.38369,0.238825,-7.53761,Hold,Hold
+0.8,1,regression,email,webinars,0.236336,-6.72789,0.204786,-8.9361,Hold,Hold
+0.8,1,regression,email,congresses,0.542475,1.07031,0.502795,-5.82776,Test first,Test first
+0.8,1,regression,email,display,0.325338,-4.59381,0.290713,-8.57779,Hold,Hold
+0.8,1,regression,webinars,reps,0.559146,0.837513,0.488484,-0.0331456,Test first,Test first
+0.8,1,regression,webinars,email,0.680655,3.69081,0.633966,1.72787,Test first,Test first
+0.8,1,regression,webinars,congresses,0.881964,7.29152,0.846842,1.67671,Test first,Test first
+0.8,1,regression,webinars,display,0.585881,1.6274,0.533333,-1.07332,Test first,Test first
+0.8,1,regression,congresses,reps,0.044352,-8.60388,0.0288579,-2.32625,Hold,Hold
+0.8,1,regression,congresses,email,0.238767,-5.75058,0.202276,-0.565238,Hold,Hold
+0.8,1,regression,congresses,webinars,0.0374752,-9.94807,0.0251401,-3.72474,Hold,Hold
+0.8,1,regression,congresses,display,0.0940908,-7.81399,0.0690092,-3.36643,Hold,Hold
+0.8,1,regression,display,reps,0.399964,-1.79587,0.346605,0.555379,Test first,Test first
+0.8,1,regression,display,email,0.547763,1.05743,0.5026,2.3164,Test first,Test first
+0.8,1,regression,display,webinars,0.339306,-3.14006,0.292465,-0.843111,Hold,Hold
+0.8,1,regression,display,congresses,0.760175,4.65813,0.710655,2.26523,Test first,Test first
+0.8,2,regression,reps,email,0.270784,-4.55307,0.228351,-1.30944,Hold,Hold
+0.8,2,regression,reps,webinars,0.149696,-4.01746,0.0977075,-3.10869,Hold,Hold
+0.8,2,regression,reps,congresses,0.483461,-0.165132,0.384933,-2.14226,Test first,Test first
+0.8,2,regression,reps,display,0.690473,2.80625,0.625553,1.7759,Test first,Test first
+0.8,2,regression,email,reps,0.671724,4.6074,0.636159,-0.853488,Test first,Test first
+0.8,2,regression,email,webinars,0.530114,0.895097,0.496467,-3.72993,Test first,Test first
+0.8,2,regression,email,congresses,0.668302,4.74743,0.634424,-2.7635,Test first,Test first
+0.8,2,regression,email,display,0.729164,7.71881,0.702395,1.15467,Test first,Test first
+0.8,2,regression,webinars,reps,0.770892,3.80666,0.707864,1.99612,Test first,Test first
+0.8,2,regression,webinars,email,0.482526,-0.441245,0.443102,0.918935,Test first,Test first
+0.8,2,regression,webinars,congresses,0.721998,3.94669,0.669929,0.086115,Test first,Test first
+0.8,2,regression,webinars,display,0.823595,6.91807,0.786739,4.00428,Test first,Test first
+0.8,2,regression,congresses,reps,0.410932,-0.982838,0.324876,0.896054,Hold,Hold
+0.8,2,regression,congresses,email,0.264633,-5.23074,0.22687,-0.181134,Hold,Hold
+0.8,2,regression,congresses,webinars,0.20983,-4.69514,0.163942,-1.98039,Hold,Hold
+0.8,2,regression,congresses,display,0.658539,2.12858,0.585748,2.90421,Test first,Test first
+0.8,2,regression,display,reps,0.228977,-4.9941,0.186605,-3.37253,Hold,Hold
+0.8,2,regression,display,email,0.196421,-9.242,0.171905,-4.44972,Hold,Hold
+0.8,2,regression,display,webinars,0.118841,-8.7064,0.0941423,-6.24898,Hold,Hold
+0.8,2,regression,display,congresses,0.211011,-4.85407,0.166559,-5.28254,Hold,Hold
+0.95,0,regression,reps,email,0.668304,5.98452,0.641527,-2.58442,Test first,Test first
+0.95,0,regression,reps,webinars,0.430521,-2.54566,0.403693,1.74698,Test first,Test first
+0.95,0,regression,reps,congresses,0.824364,5.70682,0.779099,-2.38781,Test first,Test first
+0.95,0,regression,reps,display,0.984452,27.1773,0.981131,3.5423,Move,Test first
+0.95,0,regression,email,reps,0.358162,-7.00134,0.33898,1.71631,Test first,Test first
+0.95,0,regression,email,webinars,0.35535,-9.80479,0.34137,3.96127,Test first,Test first
+0.95,0,regression,email,congresses,0.468723,-1.5523,0.448665,-0.173524,Test first,Test first
+0.95,0,regression,email,display,0.803256,19.9182,0.791193,5.75659,Test first,Test first
+0.95,0,regression,webinars,reps,0.603686,4.91202,0.582927,-3.2437,Test first,Test first
+0.95,0,regression,webinars,email,0.663842,10.6388,0.649227,-5.33014,Test first,Test first
+0.95,0,regression,webinars,congresses,0.707997,10.3611,0.689609,-5.13353,Test first,Test first
+0.95,0,regression,webinars,display,0.929466,31.8316,0.923053,0.796581,Move,Test first
+0.95,0,regression,congresses,reps,0.180508,-6.04182,0.143646,1.48665,Hold,Hold
+0.95,0,regression,congresses,email,0.491389,-0.315095,0.464109,-0.59978,Test first,Test first
+0.95,0,regression,congresses,webinars,0.280633,-8.84527,0.25896,3.73162,Hold,Hold
+0.95,0,regression,congresses,display,0.954549,20.8777,0.946345,5.52694,Move,Test first
+0.95,0,regression,display,reps,0.0125145,-33.7994,0.0105527,-5.80645,Hold,Hold
+0.95,0,regression,display,email,0.0838055,-28.0727,0.076539,-7.89288,Hold,Hold
+0.95,0,regression,display,webinars,0.0330681,-36.6028,0.029573,-3.56149,Hold,Hold
+0.95,0,regression,display,congresses,0.0247716,-28.3504,0.021066,-7.69628,Hold,Hold
+0.95,1,regression,reps,email,0.600506,3.39428,0.571283,1.64607,Test first,Test first
+0.95,1,regression,reps,webinars,0.334119,-3.7625,0.293781,-1.51344,Hold,Hold
+0.95,1,regression,reps,congresses,0.892838,9.44215,0.866679,1.59491,Test first,Test first
+0.95,1,regression,reps,display,0.510319,0.300942,0.476043,-1.15512,Test first,Test first
+0.95,1,regression,email,reps,0.365413,-6.2176,0.344825,-7.53761,Test first,Test first
+0.95,1,regression,email,webinars,0.29937,-9.78575,0.280982,-8.9361,Hold,Hold
+0.95,1,regression,email,congresses,0.570152,3.41889,0.549763,-5.82776,Test first,Test first
+0.95,1,regression,email,display,0.388235,-5.72231,0.36937,-8.57779,Test first,Test first
+0.95,1,regression,webinars,reps,0.646118,4.07179,0.611345,-0.0331456,Test first,Test first
+0.95,1,regression,webinars,email,0.688136,7.66042,0.665156,1.72787,Test first,Test first
+0.95,1,regression,webinars,congresses,0.874095,13.7083,0.85604,1.67671,Test first,Test first
+0.95,1,regression,webinars,display,0.619964,4.56708,0.594267,-1.07332,Test first,Test first
+0.95,1,regression,congresses,reps,0.0686476,-12.4108,0.0542833,-2.32625,Hold,Hold
+0.95,1,regression,congresses,email,0.281918,-8.82213,0.260278,-0.565238,Hold,Hold
+0.95,1,regression,congresses,webinars,0.065662,-15.9789,0.0545183,-3.72474,Hold,Hold
+0.95,1,regression,congresses,display,0.151427,-11.9155,0.132115,-3.36643,Hold,Hold
+0.95,1,regression,display,reps,0.463227,-1.26827,0.434438,0.555379,Test first,Test first
+0.95,1,regression,display,email,0.552731,2.32036,0.530066,2.3164,Test first,Test first
+0.95,1,regression,display,webinars,0.374292,-4.83642,0.349472,-0.843111,Test first,Test first
+0.95,1,regression,display,congresses,0.739284,8.36823,0.713831,2.26523,Test first,Test first
+0.95,2,regression,reps,email,0.319651,-7.01848,0.29619,-1.30944,Hold,Hold
+0.95,2,regression,reps,webinars,0.216198,-5.9312,0.179541,-3.10869,Hold,Hold
+0.95,2,regression,reps,congresses,0.505126,0.0896692,0.448111,-2.14226,Test first,Test first
+0.95,2,regression,reps,display,0.577018,2.09655,0.540468,1.7759,Test first,Test first
+0.95,2,regression,email,reps,0.64651,7.87513,0.62862,-0.853488,Test first,Test first
+0.95,2,regression,email,webinars,0.538326,2.29716,0.521665,-3.72993,Test first,Test first
+0.95,2,regression,email,congresses,0.647828,8.31803,0.630758,-2.7635,Test first,Test first
+0.95,2,regression,email,display,0.657893,10.3249,0.643319,1.15467,Test first,Test first
+0.95,2,regression,webinars,reps,0.731003,6.15908,0.697058,1.99612,Test first,Test first
+0.95,2,regression,webinars,email,0.489931,-0.506154,0.470064,0.918935,Test first,Test first
+0.95,2,regression,webinars,congresses,0.699325,6.60199,0.671255,0.086115,Test first,Test first
+0.95,2,regression,webinars,display,0.72462,8.60887,0.701038,4.00428,Test first,Test first
+0.95,2,regression,congresses,reps,0.42368,-1.4843,0.373676,0.896054,Test first,Test first
+0.95,2,regression,congresses,email,0.310925,-8.14954,0.289894,-0.181134,Hold,Hold
+0.95,2,regression,congresses,webinars,0.258792,-7.06227,0.230094,-1.98039,Hold,Hold
+0.95,2,regression,congresses,display,0.537005,0.965485,0.498675,2.90421,Test first,Test first
+0.95,2,regression,display,reps,0.370153,-4.2989,0.34145,-3.37253,Test first,Test first
+0.95,2,regression,display,email,0.305404,-10.9641,0.289348,-4.44972,Hold,Hold
+0.95,2,regression,display,webinars,0.246188,-9.87686,0.224849,-6.24898,Hold,Hold
+0.95,2,regression,display,congresses,0.374729,-3.85599,0.343793,-5.28254,Test first,Test first
+0,0,bayes,reps,email,0.483,0.161491,0.304,-2.58442,Hold,Hold
+0,0,bayes,reps,webinars,0.60375,0.799461,0.4335,1.74698,Test first,Test first
+0,0,bayes,reps,congresses,0.28775,-0.749652,0.1035,-2.38781,Hold,Hold
+0,0,bayes,reps,display,0.986,5.75701,0.96075,3.5423,Move,Move
+0,0,bayes,email,reps,0.343,-1.42393,0.1825,1.71631,Hold,Hold
+0,0,bayes,email,webinars,0.47525,-0.438466,0.344,3.96127,Test first,Test first
+0,0,bayes,email,congresses,0.23975,-1.98758,0.1055,-0.173524,Hold,Hold
+0,0,bayes,email,display,0.901,4.51909,0.85475,5.75659,Move,Move
+0,0,bayes,webinars,reps,0.27075,-1.92855,0.14425,-3.2437,Hold,Hold
+0,0,bayes,webinars,email,0.309,-1.58105,0.20375,-5.33014,Hold,Hold
+0,0,bayes,webinars,congresses,0.187,-2.4922,0.08575,-5.13353,Hold,Hold
+0,0,bayes,webinars,display,0.863,4.01447,0.797,0.796581,Test first,Test first
+0,0,bayes,congresses,reps,0.581,0.213075,0.30375,1.48665,Hold,Hold
+0,0,bayes,congresses,email,0.5805,0.560568,0.367,-0.59978,Test first,Test first
+0,0,bayes,congresses,webinars,0.67625,1.19854,0.503,3.73162,Test first,Test first
+0,0,bayes,congresses,display,0.9935,6.15609,0.98025,5.52694,Move,Move
+0,0,bayes,display,reps,0.0025,-8.67026,0.00025,-5.80645,Hold,Hold
+0,0,bayes,display,email,0.01025,-8.32277,0.00625,-7.89288,Hold,Hold
+0,0,bayes,display,webinars,0.0175,-7.6848,0.00825,-3.56149,Hold,Hold
+0,0,bayes,display,congresses,0.00025,-9.23391,0,-7.69628,Hold,Hold
+0,1,bayes,reps,email,0.8585,2.73987,0.74425,1.64607,Test first,Test first
+0,1,bayes,reps,webinars,0.3955,-0.348223,0.20975,-1.51344,Hold,Hold
+0,1,bayes,reps,congresses,0.924,2.65309,0.82225,1.59491,Move,Move
+0,1,bayes,reps,display,0.6125,0.776861,0.45,-1.15512,Test first,Test first
+0,1,bayes,email,reps,0.049,-6.13535,0.02175,-7.53761,Hold,Hold
+0,1,bayes,email,webinars,0.0595,-6.31258,0.0375,-8.9361,Hold,Hold
+0,1,bayes,email,congresses,0.231,-3.31127,0.16325,-5.82776,Hold,Hold
+0,1,bayes,email,display,0.11025,-5.1875,0.06475,-8.57779,Hold,Hold
+0,1,bayes,webinars,reps,0.44275,-0.469671,0.24475,-0.0331456,Hold,Hold
+0,1,bayes,webinars,email,0.789,2.44119,0.681,1.72787,Test first,Test first
+0,1,bayes,webinars,congresses,0.84375,2.35441,0.74625,1.67671,Test first,Test first
+0,1,bayes,webinars,display,0.5915,0.478178,0.429,-1.07332,Test first,Test first
+0,1,bayes,congresses,reps,0.0395,-3.83239,0.01025,-2.32625,Hold,Hold
+0,1,bayes,congresses,email,0.36975,-0.921529,0.263,-0.565238,Hold,Hold
+0,1,bayes,congresses,webinars,0.0475,-4.00962,0.01925,-3.72474,Hold,Hold
+0,1,bayes,congresses,display,0.1015,-2.88454,0.05,-3.36643,Hold,Hold
+0,1,bayes,display,reps,0.255,-1.76461,0.13675,0.555379,Hold,Hold
+0,1,bayes,display,email,0.6385,1.14625,0.51075,2.3164,Test first,Test first
+0,1,bayes,display,webinars,0.22825,-1.94184,0.12925,-0.843111,Hold,Hold
+0,1,bayes,display,congresses,0.68675,1.05947,0.5355,2.26523,Test first,Test first
+0,2,bayes,reps,email,0.17725,-1.85987,0.08775,-1.30944,Hold,Hold
+0,2,bayes,reps,webinars,0.06625,-2.39571,0.0155,-3.10869,Hold,Hold
+0,2,bayes,reps,congresses,0.17925,-1.88709,0.076,-2.14226,Hold,Hold
+0,2,bayes,reps,display,0.6715,1.17119,0.52725,1.7759,Test first,Test first
+0,2,bayes,email,reps,0.5915,0.217432,0.45275,-0.853488,Test first,Test first
+0,2,bayes,email,webinars,0.29575,-1.72195,0.164,-3.72993,Hold,Hold
+0,2,bayes,email,congresses,0.39525,-1.21333,0.24875,-2.7635,Hold,Hold
+0,2,bayes,email,display,0.72725,1.84495,0.63325,1.15467,Test first,Test first
+0,2,bayes,webinars,reps,0.72525,1.05874,0.5675,1.99612,Test first,Test first
+0,2,bayes,webinars,email,0.45225,-0.34481,0.29725,0.918935,Hold,Hold
+0,2,bayes,webinars,congresses,0.49,-0.372029,0.324,0.086115,Hold,Hold
+0,2,bayes,webinars,display,0.83325,2.68625,0.73475,4.00428,Test first,Test first
+0,2,bayes,congresses,reps,0.66575,0.84002,0.48875,0.896054,Test first,Test first
+0,2,bayes,congresses,email,0.3875,-0.563525,0.24875,-0.181134,Hold,Hold
+0,2,bayes,congresses,webinars,0.3075,-1.09936,0.17775,-1.98039,Hold,Hold
+0,2,bayes,congresses,display,0.84775,2.46754,0.73,2.90421,Test first,Test first
+0,2,bayes,display,reps,0.15375,-3.00023,0.085,-3.37253,Hold,Hold
+0,2,bayes,display,email,0.0975,-4.40378,0.06125,-4.44972,Hold,Hold
+0,2,bayes,display,webinars,0.049,-4.93962,0.0235,-6.24898,Hold,Hold
+0,2,bayes,display,congresses,0.0495,-4.431,0.01825,-5.28254,Hold,Hold
+0.5,0,bayes,reps,email,0.59275,0.844977,0.42925,-2.58442,Test first,Test first
+0.5,0,bayes,reps,webinars,0.58325,0.78179,0.429,1.74698,Test first,Test first
+0.5,0,bayes,reps,congresses,0.4375,-0.238211,0.2315,-2.38781,Hold,Hold
+0.5,0,bayes,reps,display,0.97275,6.41818,0.9545,3.5423,Move,Move
+0.5,0,bayes,email,reps,0.26975,-2.39327,0.1545,1.71631,Hold,Hold
+0.5,0,bayes,email,webinars,0.38425,-1.40227,0.27875,3.96127,Hold,Hold
+0.5,0,bayes,email,congresses,0.2635,-2.42227,0.1385,-0.173524,Hold,Hold
+0.5,0,bayes,email,display,0.8305,4.23412,0.7865,5.75659,Test first,Test first
+0.5,0,bayes,webinars,reps,0.2965,-1.91112,0.17025,-3.2437,Hold,Hold
+0.5,0,bayes,webinars,email,0.40775,-0.856936,0.29875,-5.33014,Hold,Hold
+0.5,0,bayes,webinars,congresses,0.291,-1.94012,0.175,-5.13353,Hold,Hold
+0.5,0,bayes,webinars,display,0.86625,4.71626,0.81425,0.796581,Test first,Test first
+0.5,0,bayes,congresses,reps,0.43875,-0.385904,0.2295,1.48665,Hold,Hold
+0.5,0,bayes,congresses,email,0.56725,0.668285,0.401,-0.59978,Test first,Test first
+0.5,0,bayes,congresses,webinars,0.568,0.605098,0.42325,3.73162,Test first,Test first
+0.5,0,bayes,congresses,display,0.96775,6.24148,0.94275,5.52694,Move,Move
+0.5,0,bayes,display,reps,0.013,-8.78026,0.0065,-5.80645,Hold,Hold
+0.5,0,bayes,display,email,0.0395,-7.72608,0.0225,-7.89288,Hold,Hold
+0.5,0,bayes,display,webinars,0.036,-7.78926,0.02075,-3.56149,Hold,Hold
+0.5,0,bayes,display,congresses,0.011,-8.80926,0.00675,-7.69628,Hold,Hold
+0.5,1,bayes,reps,email,0.58,0.834731,0.45725,1.64607,Test first,Test first
+0.5,1,bayes,reps,webinars,0.54675,0.544958,0.42375,-1.51344,Test first,Test first
+0.5,1,bayes,reps,congresses,0.89075,3.16091,0.80575,1.59491,Test first,Test first
+0.5,1,bayes,reps,display,0.62725,1.22149,0.5115,-1.15512,Test first,Test first
+0.5,1,bayes,email,reps,0.23775,-3.37237,0.16825,-7.53761,Hold,Hold
+0.5,1,bayes,email,webinars,0.337,-2.53595,0.2605,-8.9361,Hold,Hold
+0.5,1,bayes,email,congresses,0.5375,0.0800006,0.45375,-5.82776,Test first,Test first
+0.5,1,bayes,email,display,0.37525,-1.85942,0.3025,-8.57779,Hold,Hold
+0.5,1,bayes,webinars,reps,0.2985,-2.17135,0.2015,-0.0331456,Hold,Hold
+0.5,1,bayes,webinars,email,0.4055,-1.04516,0.321,1.72787,Hold,Hold
+0.5,1,bayes,webinars,congresses,0.63875,1.28102,0.54975,1.67671,Test first,Test first
+0.5,1,bayes,webinars,display,0.44975,-0.658399,0.36025,-1.07332,Test first,Test first
+0.5,1,bayes,congresses,reps,0.0445,-4.83357,0.01925,-2.32625,Hold,Hold
+0.5,1,bayes,congresses,email,0.166,-3.70737,0.11675,-0.565238,Hold,Hold
+0.5,1,bayes,congresses,webinars,0.13525,-3.99715,0.09025,-3.72474,Hold,Hold
+0.5,1,bayes,congresses,display,0.15275,-3.32061,0.0975,-3.36643,Hold,Hold
+0.5,1,bayes,display,reps,0.25,-2.84762,0.163,0.555379,Hold,Hold
+0.5,1,bayes,display,email,0.36125,-1.72143,0.2785,2.3164,Hold,Hold
+0.5,1,bayes,display,webinars,0.33575,-2.0112,0.25025,-0.843111,Hold,Hold
+0.5,1,bayes,display,congresses,0.57725,0.604748,0.47375,2.26523,Test first,Test first
+0.5,2,bayes,reps,email,0.267,-1.37001,0.17325,-1.30944,Hold,Hold
+0.5,2,bayes,reps,webinars,0.12525,-2.05894,0.047,-3.10869,Hold,Hold
+0.5,2,bayes,reps,congresses,0.24375,-1.50221,0.13375,-2.14226,Hold,Hold
+0.5,2,bayes,reps,display,0.555,0.53437,0.42075,1.7759,Test first,Test first
+0.5,2,bayes,email,reps,0.53925,-0.128807,0.41625,-0.853488,Test first,Test first
+0.5,2,bayes,email,webinars,0.29475,-1.8569,0.172,-3.72993,Hold,Hold
+0.5,2,bayes,email,congresses,0.3835,-1.30017,0.25125,-2.7635,Hold,Hold
+0.5,2,bayes,email,display,0.608,0.736411,0.51225,1.15467,Test first,Test first
+0.5,2,bayes,webinars,reps,0.68725,0.859008,0.52225,1.99612,Test first,Test first
+0.5,2,bayes,webinars,email,0.48175,-0.180154,0.34175,0.918935,Test first,Test first
+0.5,2,bayes,webinars,congresses,0.50325,-0.312355,0.3325,0.086115,Hold,Hold
+0.5,2,bayes,webinars,display,0.721,1.72423,0.6215,4.00428,Test first,Test first
+0.5,2,bayes,congresses,reps,0.62375,0.619595,0.46775,0.896054,Test first,Test first
+0.5,2,bayes,congresses,email,0.4205,-0.419567,0.28275,-0.181134,Hold,Hold
+0.5,2,bayes,congresses,webinars,0.311,-1.1085,0.184,-1.98039,Hold,Hold
+0.5,2,bayes,congresses,display,0.69225,1.48481,0.554,2.90421,Test first,Test first
+0.5,2,bayes,display,reps,0.264,-2.3207,0.172,-3.37253,Hold,Hold
+0.5,2,bayes,display,email,0.1805,-3.35986,0.12875,-4.44972,Hold,Hold
+0.5,2,bayes,display,webinars,0.11225,-4.04879,0.05925,-6.24898,Hold,Hold
+0.5,2,bayes,display,congresses,0.13625,-3.49206,0.07575,-5.28254,Hold,Hold
+0.8,0,bayes,reps,email,0.6455,1.34809,0.49525,-2.58442,Test first,Test first
+0.8,0,bayes,reps,webinars,0.60875,0.989326,0.452125,1.74698,Test first,Test first
+0.8,0,bayes,reps,congresses,0.561125,0.348124,0.3715,-2.38781,Test first,Test first
+0.8,0,bayes,reps,display,0.9165,5.41489,0.871625,3.5423,Move,Test first
+0.8,0,bayes,email,reps,0.230625,-3.1159,0.1265,1.71631,Hold,Hold
+0.8,0,bayes,email,webinars,0.353375,-1.9435,0.257125,3.96127,Hold,Hold
+0.8,0,bayes,email,congresses,0.292125,-2.5847,0.190125,-0.173524,Hold,Hold
+0.8,0,bayes,email,display,0.702125,2.48206,0.643375,5.75659,Test first,Test first
+0.8,0,bayes,webinars,reps,0.278625,-2.23527,0.165875,-3.2437,Hold,Hold
+0.8,0,bayes,webinars,email,0.44075,-0.704103,0.339375,-5.33014,Test first,Test first
+0.8,0,bayes,webinars,congresses,0.35225,-1.70407,0.2375,-5.13353,Hold,Hold
+0.8,0,bayes,webinars,display,0.76675,3.3627,0.70275,0.796581,Test first,Test first
+0.8,0,bayes,congresses,reps,0.333625,-1.06938,0.183,1.48665,Hold,Hold
+0.8,0,bayes,congresses,email,0.527625,0.461785,0.401125,-0.59978,Test first,Test first
+0.8,0,bayes,congresses,webinars,0.48425,0.103024,0.362875,3.73162,Test first,Test first
+0.8,0,bayes,congresses,display,0.86625,4.52859,0.806625,5.52694,Test first,Test first
+0.8,0,bayes,display,reps,0.04925,-7.38873,0.031625,-5.80645,Hold,Hold
+0.8,0,bayes,display,email,0.12575,-5.85756,0.093625,-7.89288,Hold,Hold
+0.8,0,bayes,display,webinars,0.10725,-6.21633,0.077,-3.56149,Hold,Hold
+0.8,0,bayes,display,congresses,0.062875,-6.85753,0.039125,-7.69628,Hold,Hold
+0.8,1,bayes,reps,email,0.595,1.2309,0.492,1.64607,Test first,Test first
+0.8,1,bayes,reps,webinars,0.61675,1.36576,0.50725,-1.51344,Test first,Test first
+0.8,1,bayes,reps,congresses,0.8725,3.75392,0.80275,1.59491,Test first,Test first
+0.8,1,bayes,reps,display,0.68275,2.25907,0.592,-1.15512,Test first,Test first
+0.8,1,bayes,email,reps,0.258,-3.46748,0.184,-7.53761,Hold,Hold
+0.8,1,bayes,email,webinars,0.38625,-1.87034,0.31475,-8.9361,Hold,Hold
+0.8,1,bayes,email,congresses,0.59125,0.517813,0.51625,-5.82776,Test first,Test first
+0.8,1,bayes,email,display,0.45475,-0.977038,0.38675,-8.57779,Test first,Test first
+0.8,1,bayes,webinars,reps,0.27375,-2.99296,0.20375,-0.0331456,Hold,Hold
+0.8,1,bayes,webinars,email,0.394,-1.53068,0.3115,1.72787,Hold,Hold
+0.8,1,bayes,webinars,congresses,0.593,0.992331,0.525,1.67671,Test first,Test first
+0.8,1,bayes,webinars,display,0.48025,-0.502519,0.40575,-1.07332,Test first,Test first
+0.8,1,bayes,congresses,reps,0.05525,-6.01918,0.02625,-2.32625,Hold,Hold
+0.8,1,bayes,congresses,email,0.16075,-4.5569,0.118,-0.565238,Hold,Hold
+0.8,1,bayes,congresses,webinars,0.169,-4.42204,0.12775,-3.72474,Hold,Hold
+0.8,1,bayes,congresses,display,0.20225,-3.52873,0.14825,-3.36643,Hold,Hold
+0.8,1,bayes,display,reps,0.2265,-4.03632,0.161,0.555379,Hold,Hold
+0.8,1,bayes,display,email,0.323,-2.57404,0.25325,2.3164,Hold,Hold
+0.8,1,bayes,display,webinars,0.3375,-2.43918,0.27725,-0.843111,Hold,Hold
+0.8,1,bayes,display,congresses,0.51525,-0.0510282,0.43375,2.26523,Test first,Test first
+0.8,2,bayes,reps,email,0.37275,-0.677758,0.262,-1.30944,Hold,Hold
+0.8,2,bayes,reps,webinars,0.25475,-1.45542,0.13675,-3.10869,Hold,Hold
+0.8,2,bayes,reps,congresses,0.336,-1.03596,0.209,-2.14226,Hold,Hold
+0.8,2,bayes,reps,display,0.496,0.181783,0.3735,1.7759,Test first,Test first
+0.8,2,bayes,email,reps,0.475,-0.95635,0.35375,-0.853488,Test first,Test first
+0.8,2,bayes,email,webinars,0.308,-2.13936,0.18975,-3.72993,Hold,Hold
+0.8,2,bayes,email,congresses,0.3625,-1.7199,0.2465,-2.7635,Hold,Hold
+0.8,2,bayes,email,display,0.485,-0.502159,0.38,1.15467,Test first,Test first
+0.8,2,bayes,webinars,reps,0.5745,0.210921,0.4265,1.99612,Test first,Test first
+0.8,2,bayes,webinars,email,0.483,-0.194429,0.347,0.918935,Test first,Test first
+0.8,2,bayes,webinars,congresses,0.46375,-0.552629,0.323,0.086115,Hold,Hold
+0.8,2,bayes,webinars,display,0.594,0.665112,0.46775,4.00428,Test first,Test first
+0.8,2,bayes,congresses,reps,0.5355,0.138024,0.39975,0.896054,Test first,Test first
+0.8,2,bayes,congresses,email,0.438,-0.267327,0.31725,-0.181134,Hold,Hold
+0.8,2,bayes,congresses,webinars,0.345,-1.04499,0.21575,-1.98039,Hold,Hold
+0.8,2,bayes,congresses,display,0.56425,0.592214,0.4355,2.90421,Test first,Test first
+0.8,2,bayes,display,reps,0.35375,-1.73645,0.25775,-3.37253,Hold,Hold
+0.8,2,bayes,display,email,0.30475,-2.1418,0.2155,-4.44972,Hold,Hold
+0.8,2,bayes,display,webinars,0.2185,-2.91946,0.13425,-6.24898,Hold,Hold
+0.8,2,bayes,display,congresses,0.26075,-2.5,0.17075,-5.28254,Hold,Hold
+0.95,0,bayes,reps,email,0.646,1.46408,0.512,-2.58442,Test first,Test first
+0.95,0,bayes,reps,webinars,0.63175,1.19764,0.501,1.74698,Test first,Test first
+0.95,0,bayes,reps,congresses,0.6365,0.954665,0.48375,-2.38781,Test first,Test first
+0.95,0,bayes,reps,display,0.778,3.23118,0.69375,3.5423,Test first,Test first
+0.95,0,bayes,email,reps,0.24075,-3.40542,0.14375,1.71631,Hold,Hold
+0.95,0,bayes,email,webinars,0.36175,-2.03113,0.27325,3.96127,Hold,Hold
+0.95,0,bayes,email,congresses,0.36,-2.2741,0.267,-0.173524,Hold,Hold
+0.95,0,bayes,email,display,0.529,0.0024071,0.45125,5.75659,Test first,Test first
+0.95,0,bayes,webinars,reps,0.274,-2.6516,0.1695,-3.2437,Hold,Hold
+0.95,0,bayes,webinars,email,0.42525,-1.01087,0.32025,-5.33014,Hold,Hold
+0.95,0,bayes,webinars,congresses,0.404,-1.52029,0.302,-5.13353,Hold,Hold
+0.95,0,bayes,webinars,display,0.57525,0.756219,0.49125,0.796581,Test first,Test first
+0.95,0,bayes,congresses,reps,0.283,-1.84481,0.176,1.48665,Hold,Hold
+0.95,0,bayes,congresses,email,0.46325,-0.204079,0.35775,-0.59978,Test first,Test first
+0.95,0,bayes,congresses,webinars,0.42325,-0.47052,0.32925,3.73162,Hold,Hold
+0.95,0,bayes,congresses,display,0.63275,1.56301,0.5395,5.52694,Test first,Test first
+0.95,0,bayes,display,reps,0.16125,-4.8443,0.1095,-5.80645,Hold,Hold
+0.95,0,bayes,display,email,0.27325,-3.20357,0.20925,-7.89288,Hold,Hold
+0.95,0,bayes,display,webinars,0.26325,-3.47001,0.19975,-3.56149,Hold,Hold
+0.95,0,bayes,display,congresses,0.24725,-3.71299,0.19025,-7.69628,Hold,Hold
+0.95,1,bayes,reps,email,0.5545,0.983091,0.454,1.64607,Test first,Test first
+0.95,1,bayes,reps,webinars,0.5415,0.981696,0.454,-1.51344,Test first,Test first
+0.95,1,bayes,reps,congresses,0.77825,2.88607,0.70225,1.59491,Test first,Test first
+0.95,1,bayes,reps,display,0.62425,1.85737,0.53725,-1.15512,Test first,Test first
+0.95,1,bayes,email,reps,0.301,-3.29789,0.22275,-7.53761,Hold,Hold
+0.95,1,bayes,email,webinars,0.39625,-2.05,0.32325,-8.9361,Hold,Hold
+0.95,1,bayes,email,congresses,0.53525,-0.14563,0.47225,-5.82776,Test first,Test first
+0.95,1,bayes,email,display,0.449,-1.17433,0.387,-8.57779,Test first,Test first
+0.95,1,bayes,webinars,reps,0.34525,-2.72669,0.2605,-0.0331456,Hold,Hold
+0.95,1,bayes,webinars,email,0.417,-1.4774,0.34475,1.72787,Test first,Test first
+0.95,1,bayes,webinars,congresses,0.578,0.425572,0.51625,1.67671,Test first,Test first
+0.95,1,bayes,webinars,display,0.472,-0.603124,0.40625,-1.07332,Test first,Test first
+0.95,1,bayes,congresses,reps,0.128,-5.14993,0.09775,-2.32625,Hold,Hold
+0.95,1,bayes,congresses,email,0.2085,-3.90064,0.16175,-0.565238,Hold,Hold
+0.95,1,bayes,congresses,webinars,0.21925,-3.90204,0.1765,-3.72474,Hold,Hold
+0.95,1,bayes,congresses,display,0.2795,-3.02636,0.223,-3.36643,Hold,Hold
+0.95,1,bayes,display,reps,0.27875,-3.63451,0.2195,0.555379,Hold,Hold
+0.95,1,bayes,display,email,0.356,-2.38523,0.2955,2.3164,Hold,Hold
+0.95,1,bayes,display,webinars,0.3515,-2.38662,0.28975,-0.843111,Hold,Hold
+0.95,1,bayes,display,congresses,0.50225,-0.482252,0.4365,2.26523,Test first,Test first
+0.95,2,bayes,reps,email,0.4805,0.105574,0.35775,-1.30944,Test first,Test first
+0.95,2,bayes,reps,webinars,0.41025,-0.535341,0.283,-3.10869,Hold,Hold
+0.95,2,bayes,reps,congresses,0.4345,-0.469636,0.3165,-2.14226,Hold,Hold
+0.95,2,bayes,reps,display,0.48275,0.149296,0.37175,1.7759,Test first,Test first
+0.95,2,bayes,email,reps,0.369,-1.8963,0.2725,-0.853488,Hold,Hold
+0.95,2,bayes,email,webinars,0.33025,-2.19239,0.2275,-3.72993,Hold,Hold
+0.95,2,bayes,email,congresses,0.34375,-2.12669,0.23975,-2.7635,Hold,Hold
+0.95,2,bayes,email,display,0.3995,-1.50776,0.30375,1.15467,Hold,Hold
+0.95,2,bayes,webinars,reps,0.46175,-0.794515,0.33775,1.99612,Test first,Test first
+0.95,2,bayes,webinars,email,0.45725,-0.449691,0.34925,0.918935,Test first,Test first
+0.95,2,bayes,webinars,congresses,0.43325,-1.0249,0.3135,0.086115,Hold,Hold
+0.95,2,bayes,webinars,display,0.4765,-0.405969,0.35775,4.00428,Test first,Test first
+0.95,2,bayes,congresses,reps,0.46,-0.460404,0.35475,0.896054,Test first,Test first
+0.95,2,bayes,congresses,email,0.468,-0.115579,0.3485,-0.181134,Test first,Test first
+0.95,2,bayes,congresses,webinars,0.39925,-0.756494,0.284,-1.98039,Hold,Hold
+0.95,2,bayes,congresses,display,0.4805,-0.0718571,0.36475,2.90421,Test first,Test first
+0.95,2,bayes,display,reps,0.40325,-1.48897,0.2875,-3.37253,Hold,Hold
+0.95,2,bayes,display,email,0.40375,-1.14414,0.302,-4.44972,Hold,Hold
+0.95,2,bayes,display,webinars,0.343,-1.78506,0.2295,-6.24898,Hold,Hold
+0.95,2,bayes,display,congresses,0.36,-1.71935,0.24575,-5.28254,Hold,Hold
+0,0,regression_true_curves,reps,email,0.427041,-0.535629,0.299079,-2.58442,Hold,Hold
+0,0,regression_true_curves,reps,webinars,0.609298,0.925982,0.491151,1.74698,Test first,Test first
+0,0,regression_true_curves,reps,congresses,0.231046,-1.17963,0.0875752,-2.38781,Hold,Hold
+0,0,regression_true_curves,reps,display,0.99731,7.6294,0.992373,3.5423,Move,Move
+0,0,regression_true_curves,email,reps,0.448209,-0.56397,0.359065,1.71631,Test first,Test first
+0,0,regression_true_curves,email,webinars,0.54892,0.669446,0.475798,3.96127,Test first,Test first
+0,0,regression_true_curves,email,congresses,0.368286,-1.43617,0.284196,-0.173524,Hold,Hold
+0,0,regression_true_curves,email,display,0.936123,7.37287,0.906207,5.75659,Move,Test first
+0,0,regression_true_curves,webinars,reps,0.316493,-1.81969,0.229787,-3.2437,Hold,Hold
+0,0,regression_true_curves,webinars,email,0.33121,-2.04789,0.258007,-5.33014,Hold,Hold
+0,0,regression_true_curves,webinars,congresses,0.230356,-2.69189,0.156034,-5.13353,Hold,Hold
+0,0,regression_true_curves,webinars,display,0.913358,6.11714,0.872896,0.796581,Move,Test first
+0,0,regression_true_curves,congresses,reps,0.59706,0.490263,0.399167,1.48665,Test first,Test first
+0,0,regression_true_curves,congresses,email,0.534247,0.262068,0.404391,-0.59978,Test first,Test first
+0,0,regression_true_curves,congresses,webinars,0.695776,1.72368,0.585179,3.73162,Test first,Test first
+0,0,regression_true_curves,congresses,display,0.997897,8.4271,0.994302,5.52694,Move,Move
+0,0,regression_true_curves,display,reps,0.000539918,-10.4361,0.000178855,-5.80645,Hold,Hold
+0,0,regression_true_curves,display,email,0.00346328,-10.6643,0.00160666,-7.89288,Hold,Hold
+0,0,regression_true_curves,display,webinars,0.0187317,-9.20267,0.0106409,-3.56149,Hold,Hold
+0,0,regression_true_curves,display,congresses,0.00014765,-11.3083,4.35618e-05,-7.69628,Hold,Hold
+0,1,regression_true_curves,reps,email,0.896126,3.21869,0.807744,1.64607,Test first,Test first
+0,1,regression_true_curves,reps,webinars,0.1965,-1.78863,0.0918559,-1.51344,Hold,Hold
+0,1,regression_true_curves,reps,congresses,0.826968,2.19378,0.696123,1.59491,Test first,Test first
+0,1,regression_true_curves,reps,display,0.627518,0.866442,0.480001,-1.15512,Test first,Test first
+0,1,regression_true_curves,email,reps,0.0228414,-9.06166,0.0133669,-7.53761,Hold,Hold
+0,1,regression_true_curves,email,webinars,0.0123282,-10.7774,0.00711911,-8.9361,Hold,Hold
+0,1,regression_true_curves,email,congresses,0.096663,-6.79497,0.0679946,-5.82776,Hold,Hold
+0,1,regression_true_curves,email,display,0.0435295,-8.1223,0.0274718,-8.57779,Hold,Hold
+0,1,regression_true_curves,webinars,reps,0.672542,1.23039,0.533359,-0.0331456,Test first,Test first
+0,1,regression_true_curves,webinars,email,0.907339,4.522,0.84916,1.72787,Move,Test first
+0,1,regression_true_curves,webinars,congresses,0.889225,3.49708,0.808926,1.67671,Test first,Test first
+0,1,regression_true_curves,webinars,display,0.744608,2.16974,0.638599,-1.07332,Test first,Test first
+0,1,regression_true_curves,congresses,reps,0.125367,-2.78089,0.0595398,-2.32625,Hold,Hold
+0,1,regression_true_curves,congresses,email,0.562199,0.510714,0.440391,-0.565238,Test first,Test first
+0,1,regression_true_curves,congresses,webinars,0.0240059,-4.49661,0.00799374,-3.72474,Hold,Hold
+0,1,regression_true_curves,congresses,display,0.252245,-1.84154,0.151784,-3.36643,Hold,Hold
+0,1,regression_true_curves,display,reps,0.304786,-1.4919,0.197019,0.555379,Hold,Hold
+0,1,regression_true_curves,display,email,0.715144,1.79971,0.599756,2.3164,Test first,Test first
+0,1,regression_true_curves,display,webinars,0.140242,-3.20761,0.078726,-0.843111,Hold,Hold
+0,1,regression_true_curves,display,congresses,0.603789,0.77479,0.469509,2.26523,Test first,Test first
+0,2,regression_true_curves,reps,email,0.170126,-2.53616,0.0921269,-1.30944,Hold,Hold
+0,2,regression_true_curves,reps,webinars,0.031739,-2.86224,0.00634358,-3.10869,Hold,Hold
+0,2,regression_true_curves,reps,congresses,0.249302,-1.42118,0.124837,-2.14226,Hold,Hold
+0,2,regression_true_curves,reps,display,0.778548,1.9429,0.645299,1.7759,Test first,Test first
+0,2,regression_true_curves,email,reps,0.607251,1.21858,0.519471,-0.853488,Test first,Test first
+0,2,regression_true_curves,email,webinars,0.384251,-1.40846,0.307423,-3.72993,Hold,Hold
+0,2,regression_true_curves,email,congresses,0.502578,0.0325959,0.423972,-2.7635,Test first,Test first
+0,2,regression_true_curves,email,display,0.735169,3.39668,0.671345,1.15467,Test first,Test first
+0,2,regression_true_curves,webinars,reps,0.687731,1.44887,0.560282,1.99612,Test first,Test first
+0,2,regression_true_curves,webinars,email,0.417459,-0.852091,0.32533,0.918935,Hold,Hold
+0,2,regression_true_curves,webinars,congresses,0.52676,0.262882,0.425353,0.086115,Test first,Test first
+0,2,regression_true_curves,webinars,display,0.812585,3.62696,0.739948,4.00428,Test first,Test first
+0,2,regression_true_curves,congresses,reps,0.461795,-0.252209,0.317025,0.896054,Hold,Hold
+0,2,regression_true_curves,congresses,email,0.239504,-2.55317,0.162464,-0.181134,Hold,Hold
+0,2,regression_true_curves,congresses,webinars,0.161055,-2.87925,0.0913942,-1.98039,Hold,Hold
+0,2,regression_true_curves,congresses,display,0.787105,1.92588,0.649214,2.90421,Test first,Test first
+0,2,regression_true_curves,display,reps,0.106667,-3.59397,0.0561336,-3.37253,Hold,Hold
+0,2,regression_true_curves,display,email,0.0684321,-5.89494,0.0411463,-4.44972,Hold,Hold
+0,2,regression_true_curves,display,webinars,0.0219022,-6.22102,0.00978484,-6.24898,Hold,Hold
+0,2,regression_true_curves,display,congresses,0.025045,-4.77996,0.00908687,-5.28254,Hold,Hold
+0.5,0,regression_true_curves,reps,email,0.543451,0.415235,0.438929,-2.58442,Test first,Test first
+0.5,0,regression_true_curves,reps,webinars,0.504068,0.0465074,0.417201,1.74698,Test first,Test first
+0.5,0,regression_true_curves,reps,congresses,0.440686,-0.32247,0.270389,-2.38781,Hold,Hold
+0.5,0,regression_true_curves,reps,display,0.994286,9.25913,0.988123,3.5423,Move,Move
+0.5,0,regression_true_curves,email,reps,0.364743,-1.91558,0.299376,1.71631,Hold,Hold
+0.5,0,regression_true_curves,email,webinars,0.41898,-1.58494,0.369381,3.96127,Test first,Test first
+0.5,0,regression_true_curves,email,congresses,0.364779,-1.95392,0.300658,-0.173524,Hold,Hold
+0.5,0,regression_true_curves,email,display,0.878249,7.62768,0.844696,5.75659,Test first,Test first
+0.5,0,regression_true_curves,webinars,reps,0.444763,-0.711704,0.369182,-3.2437,Test first,Test first
+0.5,0,regression_true_curves,webinars,email,0.49927,-0.0123386,0.440337,-5.33014,Test first,Test first
+0.5,0,regression_true_curves,webinars,congresses,0.440071,-0.750043,0.362504,-5.13353,Test first,Test first
+0.5,0,regression_true_curves,webinars,display,0.924266,8.83155,0.898473,0.796581,Move,Test first
+0.5,0,regression_true_curves,congresses,reps,0.395362,-0.661443,0.252658,1.48665,Hold,Hold
+0.5,0,regression_true_curves,congresses,email,0.503668,0.0379223,0.407781,-0.59978,Test first,Test first
+0.5,0,regression_true_curves,congresses,webinars,0.471523,-0.330805,0.386915,3.73162,Test first,Test first
+0.5,0,regression_true_curves,congresses,display,0.990994,8.88181,0.982278,5.52694,Move,Move
+0.5,0,regression_true_curves,display,reps,0.0016308,-12.4246,0.000759283,-5.80645,Hold,Hold
+0.5,0,regression_true_curves,display,email,0.0159068,-11.7253,0.00999221,-7.89288,Hold,Hold
+0.5,0,regression_true_curves,display,webinars,0.0238013,-12.094,0.0160861,-3.56149,Hold,Hold
+0.5,0,regression_true_curves,display,congresses,0.00113991,-12.463,0.000505414,-7.69628,Hold,Hold
+0.5,1,regression_true_curves,reps,email,0.848696,3.27406,0.76321,1.64607,Test first,Test first
+0.5,1,regression_true_curves,reps,webinars,0.257808,-1.82961,0.15758,-1.51344,Hold,Hold
+0.5,1,regression_true_curves,reps,congresses,0.936217,4.97276,0.888593,1.59491,Move,Test first
+0.5,1,regression_true_curves,reps,display,0.776977,2.50651,0.676629,-1.15512,Test first,Test first
+0.5,1,regression_true_curves,email,reps,0.0368089,-9.83709,0.0245006,-7.53761,Hold,Hold
+0.5,1,regression_true_curves,email,webinars,0.0259191,-11.576,0.0174276,-8.9361,Hold,Hold
+0.5,1,regression_true_curves,email,congresses,0.221209,-4.77359,0.176549,-5.82776,Hold,Hold
+0.5,1,regression_true_curves,email,display,0.128477,-7.23984,0.0986341,-8.57779,Hold,Hold
+0.5,1,regression_true_curves,webinars,reps,0.600283,0.932682,0.492684,-0.0331456,Test first,Test first
+0.5,1,regression_true_curves,webinars,email,0.833998,4.29748,0.771815,1.72787,Test first,Test first
+0.5,1,regression_true_curves,webinars,congresses,0.93859,5.99618,0.901002,1.67671,Move,Test first
+0.5,1,regression_true_curves,webinars,display,0.789848,3.52993,0.718334,-1.07332,Test first,Test first
+0.5,1,regression_true_curves,congresses,reps,0.0416796,-5.93716,0.0217204,-2.32625,Hold,Hold
+0.5,1,regression_true_curves,congresses,email,0.263547,-2.57236,0.190037,-0.565238,Hold,Hold
+0.5,1,regression_true_curves,congresses,webinars,0.00913842,-7.67603,0.00390068,-3.72474,Hold,Hold
+0.5,1,regression_true_curves,congresses,display,0.139448,-3.33991,0.0799973,-3.36643,Hold,Hold
+0.5,1,regression_true_curves,display,reps,0.164773,-3.50371,0.105285,0.555379,Hold,Hold
+0.5,1,regression_true_curves,display,email,0.487477,-0.13891,0.398444,2.3164,Test first,Test first
+0.5,1,regression_true_curves,display,webinars,0.088437,-5.24258,0.05414,-0.843111,Hold,Hold
+0.5,1,regression_true_curves,display,congresses,0.685636,1.55979,0.568906,2.26523,Test first,Test first
+0.5,2,regression_true_curves,reps,email,0.208759,-2.96496,0.139354,-1.30944,Hold,Hold
+0.5,2,regression_true_curves,reps,webinars,0.0894744,-2.77127,0.0340569,-3.10869,Hold,Hold
+0.5,2,regression_true_curves,reps,congresses,0.322029,-1.23224,0.201494,-2.14226,Hold,Hold
+0.5,2,regression_true_curves,reps,display,0.759896,2.41676,0.660594,1.7759,Test first,Test first
+0.5,2,regression_true_curves,email,reps,0.64693,2.22024,0.582096,-0.853488,Test first,Test first
+0.5,2,regression_true_curves,email,webinars,0.479694,-0.335537,0.419698,-3.72993,Test first,Test first
+0.5,2,regression_true_curves,email,congresses,0.575156,1.20349,0.512782,-2.7635,Test first,Test first
+0.5,2,regression_true_curves,email,display,0.74674,4.85249,0.701084,1.15467,Test first,Test first
+0.5,2,regression_true_curves,webinars,reps,0.662175,1.62551,0.563972,1.99612,Test first,Test first
+0.5,2,regression_true_curves,webinars,email,0.426006,-1.12396,0.36224,0.918935,Test first,Test first
+0.5,2,regression_true_curves,webinars,congresses,0.548398,0.608768,0.468851,0.086115,Test first,Test first
+0.5,2,regression_true_curves,webinars,display,0.785586,4.25777,0.727623,4.00428,Test first,Test first
+0.5,2,regression_true_curves,congresses,reps,0.459539,-0.339417,0.344276,0.896054,Test first,Test first
+0.5,2,regression_true_curves,congresses,email,0.252163,-3.08888,0.188521,-0.181134,Hold,Hold
+0.5,2,regression_true_curves,congresses,webinars,0.217327,-2.89519,0.146808,-1.98039,Hold,Hold
+0.5,2,regression_true_curves,congresses,display,0.769753,2.29284,0.661445,2.90421,Test first,Test first
+0.5,2,regression_true_curves,display,reps,0.149368,-4.08027,0.0980875,-3.37253,Hold,Hold
+0.5,2,regression_true_curves,display,email,0.111241,-6.82974,0.0811351,-4.44972,Hold,Hold
+0.5,2,regression_true_curves,display,webinars,0.0557471,-6.63605,0.0337135,-6.24898,Hold,Hold
+0.5,2,regression_true_curves,display,congresses,0.0577649,-5.09702,0.0301074,-5.28254,Hold,Hold
+0.8,0,regression_true_curves,reps,email,0.605063,1.45223,0.53307,-2.58442,Test first,Test first
+0.8,0,regression_true_curves,reps,webinars,0.444748,-0.940361,0.387185,1.74698,Test first,Test first
+0.8,0,regression_true_curves,reps,congresses,0.661109,1.33902,0.541902,-2.38781,Test first,Test first
+0.8,0,regression_true_curves,reps,display,0.988566,12.5894,0.982033,3.5423,Move,Test first
+0.8,0,regression_true_curves,email,reps,0.363043,-2.76979,0.316774,1.71631,Hold,Hold
+0.8,0,regression_true_curves,email,webinars,0.377148,-3.58908,0.344526,3.96127,Test first,Test first
+0.8,0,regression_true_curves,email,congresses,0.434753,-1.30969,0.386025,-0.173524,Test first,Test first
+0.8,0,regression_true_curves,email,display,0.841435,9.94067,0.815947,5.75659,Test first,Test first
+0.8,0,regression_true_curves,webinars,reps,0.544191,0.847654,0.492042,-3.2437,Test first,Test first
+0.8,0,regression_true_curves,webinars,email,0.594677,2.42096,0.555921,-5.33014,Test first,Test first
+0.8,0,regression_true_curves,webinars,congresses,0.623213,2.30775,0.570606,-5.13353,Test first,Test first
+0.8,0,regression_true_curves,webinars,display,0.925621,13.5581,0.909569,0.796581,Move,Test first
+0.8,0,regression_true_curves,congresses,reps,0.249774,-2.42521,0.170326,1.48665,Hold,Hold
+0.8,0,regression_true_curves,congresses,email,0.440542,-0.851904,0.372533,-0.59978,Test first,Test first
+0.8,0,regression_true_curves,congresses,webinars,0.31406,-3.2445,0.263208,3.73162,Hold,Hold
+0.8,0,regression_true_curves,congresses,display,0.973273,10.2852,0.95955,5.52694,Move,Test first
+0.8,0,regression_true_curves,display,reps,0.00571447,-16.1759,0.00365896,-5.80645,Hold,Hold
+0.8,0,regression_true_curves,display,email,0.0427199,-14.6026,0.0331456,-7.89288,Hold,Hold
+0.8,0,regression_true_curves,display,webinars,0.0341143,-16.9952,0.0268355,-3.56149,Hold,Hold
+0.8,0,regression_true_curves,display,congresses,0.00702498,-14.7158,0.00440715,-7.69628,Hold,Hold
+0.8,1,regression_true_curves,reps,email,0.885917,5.20835,0.835108,1.64607,Test first,Test first
+0.8,1,regression_true_curves,reps,webinars,0.282531,-2.39156,0.207408,-1.51344,Hold,Hold
+0.8,1,regression_true_curves,reps,congresses,0.939509,7.33709,0.909991,1.59491,Move,Test first
+0.8,1,regression_true_curves,reps,display,0.773217,3.31142,0.699654,-1.15512,Test first,Test first
+0.8,1,regression_true_curves,email,reps,0.0445627,-12.6746,0.0334238,-7.53761,Hold,Hold
+0.8,1,regression_true_curves,email,webinars,0.0367124,-15.0014,0.0281891,-8.9361,Hold,Hold
+0.8,1,regression_true_curves,email,congresses,0.258047,-5.27274,0.219967,-5.82776,Hold,Hold
+0.8,1,regression_true_curves,email,display,0.155352,-9.29841,0.130862,-8.57779,Hold,Hold
+0.8,1,regression_true_curves,webinars,reps,0.662439,2.30469,0.593795,-0.0331456,Test first,Test first
+0.8,1,regression_true_curves,webinars,email,0.876174,7.57784,0.842328,1.72787,Test first,Test first
+0.8,1,regression_true_curves,webinars,congresses,0.949935,9.70658,0.930047,1.67671,Move,Test first
+0.8,1,regression_true_curves,webinars,display,0.808012,5.68091,0.76351,-1.07332,Test first,Test first
+0.8,1,regression_true_curves,congresses,reps,0.0446491,-8.42037,0.0288099,-2.32625,Hold,Hold
+0.8,1,regression_true_curves,congresses,email,0.273783,-3.14723,0.214137,-0.565238,Hold,Hold
+0.8,1,regression_true_curves,congresses,webinars,0.0127927,-10.7471,0.00742083,-3.72474,Hold,Hold
+0.8,1,regression_true_curves,congresses,display,0.114045,-5.04416,0.0745526,-3.36643,Hold,Hold
+0.8,1,regression_true_curves,display,reps,0.188852,-4.25666,0.138161,0.555379,Hold,Hold
+0.8,1,regression_true_curves,display,email,0.562783,1.01649,0.501023,2.3164,Test first,Test first
+0.8,1,regression_true_curves,display,webinars,0.121647,-6.58342,0.0896331,-0.843111,Hold,Hold
+0.8,1,regression_true_curves,display,congresses,0.763326,3.14523,0.687682,2.26523,Test first,Test first
+0.8,2,regression_true_curves,reps,email,0.353308,-2.06543,0.288256,-1.30944,Hold,Hold
+0.8,2,regression_true_curves,reps,webinars,0.189935,-2.67518,0.114102,-3.10869,Hold,Hold
+0.8,2,regression_true_curves,reps,congresses,0.391231,-1.06777,0.296494,-2.14226,Hold,Hold
+0.8,2,regression_true_curves,reps,display,0.720823,2.94276,0.650446,1.7759,Test first,Test first
+0.8,2,regression_true_curves,email,reps,0.541486,0.936102,0.497163,-0.853488,Test first,Test first
+0.8,2,regression_true_curves,email,webinars,0.440187,-1.54332,0.402071,-3.72993,Test first,Test first
+0.8,2,regression_true_curves,email,congresses,0.502645,0.0640818,0.461434,-2.7635,Test first,Test first
+0.8,2,regression_true_curves,email,display,0.637773,4.07461,0.604889,1.15467,Test first,Test first
+0.8,2,regression_true_curves,webinars,reps,0.624099,1.7927,0.555617,1.99612,Test first,Test first
+0.8,2,regression_true_curves,webinars,email,0.496644,-0.0769809,0.453151,0.918935,Test first,Test first
+0.8,2,regression_true_curves,webinars,congresses,0.550937,0.920676,0.495599,0.086115,Test first,Test first
+0.8,2,regression_true_curves,webinars,display,0.737762,4.9312,0.694105,4.00428,Test first,Test first
+0.8,2,regression_true_curves,congresses,reps,0.468224,-0.388233,0.387792,0.896054,Test first,Test first
+0.8,2,regression_true_curves,congresses,email,0.371516,-2.25791,0.318126,-0.181134,Hold,Hold
+0.8,2,regression_true_curves,congresses,webinars,0.296499,-2.86766,0.235578,-1.98039,Hold,Hold
+0.8,2,regression_true_curves,congresses,display,0.73084,2.75027,0.652383,2.90421,Test first,Test first
+0.8,2,regression_true_curves,display,reps,0.21239,-4.63082,0.16602,-3.37253,Hold,Hold
+0.8,2,regression_true_curves,display,email,0.231584,-6.5005,0.198708,-4.44972,Hold,Hold
+0.8,2,regression_true_curves,display,webinars,0.122638,-7.11025,0.0926845,-6.24898,Hold,Hold
+0.8,2,regression_true_curves,display,congresses,0.123368,-5.50284,0.085722,-5.28254,Hold,Hold
+0.95,0,regression_true_curves,reps,email,0.632188,2.91393,0.587766,-2.58442,Test first,Test first
+0.95,0,regression_true_curves,reps,webinars,0.39879,-2.8725,0.36477,1.74698,Test first,Test first
+0.95,0,regression_true_curves,reps,congresses,0.861296,5.98994,0.817369,-2.38781,Test first,Test first
+0.95,0,regression_true_curves,reps,display,0.980823,21.2881,0.97587,3.5423,Move,Test first
+0.95,0,regression_true_curves,email,reps,0.40191,-3.13468,0.371597,1.71631,Test first,Test first
+0.95,0,regression_true_curves,email,webinars,0.367184,-6.30228,0.347109,3.96127,Test first,Test first
+0.95,0,regression_true_curves,email,congresses,0.581461,2.56016,0.549864,-0.173524,Test first,Test first
+0.95,0,regression_true_curves,email,display,0.836734,17.8583,0.822867,5.75659,Test first,Test first
+0.95,0,regression_true_curves,webinars,reps,0.626746,4.12445,0.59673,-3.2437,Test first,Test first
+0.95,0,regression_true_curves,webinars,email,0.657865,6.74328,0.635466,-5.33014,Test first,Test first
+0.95,0,regression_true_curves,webinars,congresses,0.783534,9.81928,0.759429,-5.13353,Test first,Test first
+0.95,0,regression_true_curves,webinars,display,0.927535,25.1174,0.919248,0.796581,Move,Test first
+0.95,0,regression_true_curves,congresses,reps,0.106182,-7.52243,0.0790012,1.48665,Hold,Hold
+0.95,0,regression_true_curves,congresses,email,0.282313,-4.9036,0.24407,-0.59978,Hold,Hold
+0.95,0,regression_true_curves,congresses,webinars,0.171088,-10.69,0.149537,3.73162,Hold,Hold
+0.95,0,regression_true_curves,congresses,display,0.925578,13.4705,0.90941,5.52694,Move,Test first
+0.95,0,regression_true_curves,display,reps,0.0154937,-26.0005,0.0125833,-5.80645,Hold,Hold
+0.95,0,regression_true_curves,display,email,0.0753703,-23.3817,0.067077,-7.89288,Hold,Hold
+0.95,0,regression_true_curves,display,webinars,0.0468054,-29.1681,0.041498,-3.56149,Hold,Hold
+0.95,0,regression_true_curves,display,congresses,0.0327552,-20.3057,0.0267199,-7.69628,Hold,Hold
+0.95,1,regression_true_curves,reps,email,0.962058,11.9874,0.948279,1.64607,Move,Test first
+0.95,1,regression_true_curves,reps,webinars,0.214374,-5.79469,0.176826,-1.51344,Hold,Hold
+0.95,1,regression_true_curves,reps,congresses,0.930529,10.8748,0.910613,1.59491,Move,Test first
+0.95,1,regression_true_curves,reps,display,0.612959,1.78209,0.550128,-1.15512,Test first,Test first
+0.95,1,regression_true_curves,email,reps,0.0164142,-24.8945,0.0132598,-7.53761,Hold,Hold
+0.95,1,regression_true_curves,email,webinars,0.0164846,-30.6545,0.0138712,-8.9361,Hold,Hold
+0.95,1,regression_true_curves,email,congresses,0.1104,-13.9849,0.0948503,-5.82776,Hold,Hold
+0.95,1,regression_true_curves,email,display,0.0567805,-23.0777,0.0494367,-8.57779,Hold,Hold
+0.95,1,regression_true_curves,webinars,reps,0.790741,8.05068,0.760741,-0.0331456,Test first,Test first
+0.95,1,regression_true_curves,webinars,email,0.950966,20.0728,0.942092,1.72787,Move,Test first
+0.95,1,regression_true_curves,webinars,congresses,0.964206,18.9602,0.95615,1.67671,Move,Test first
+0.95,1,regression_true_curves,webinars,display,0.810405,9.86751,0.785373,-1.07332,Test first,Test first
+0.95,1,regression_true_curves,congresses,reps,0.056472,-12.1791,0.0432635,-2.32625,Hold,Hold
+0.95,1,regression_true_curves,congresses,email,0.491009,-0.156957,0.434025,-0.565238,Test first,Test first
+0.95,1,regression_true_curves,congresses,webinars,0.0145922,-17.939,0.0107109,-3.72474,Hold,Hold
+0.95,1,regression_true_curves,congresses,display,0.0645156,-10.3622,0.0481447,-3.36643,Hold,Hold
+0.95,1,regression_true_curves,display,reps,0.368365,-2.28989,0.314583,0.555379,Hold,Hold
+0.95,1,regression_true_curves,display,email,0.829744,9.73221,0.803855,2.3164,Test first,Test first
+0.95,1,regression_true_curves,display,webinars,0.19296,-8.04985,0.164923,-0.843111,Hold,Hold
+0.95,1,regression_true_curves,display,congresses,0.886028,8.61967,0.856872,2.26523,Test first,Test first
+0.95,2,regression_true_curves,reps,email,0.523854,0.5588,0.481162,-1.30944,Test first,Test first
+0.95,2,regression_true_curves,reps,webinars,0.302083,-2.83194,0.241584,-3.10869,Hold,Hold
+0.95,2,regression_true_curves,reps,congresses,0.373183,-2.10428,0.316667,-2.14226,Hold,Hold
+0.95,2,regression_true_curves,reps,display,0.58878,1.96726,0.543932,1.7759,Test first,Test first
+0.95,2,regression_true_curves,email,reps,0.409119,-3.64192,0.3848,-0.853488,Test first,Test first
+0.95,2,regression_true_curves,email,webinars,0.369254,-6.27354,0.349372,-3.72993,Test first,Test first
+0.95,2,regression_true_curves,email,congresses,0.37359,-5.54588,0.351802,-2.7635,Test first,Test first
+0.95,2,regression_true_curves,email,display,0.473184,-1.47434,0.455057,1.15467,Test first,Test first
+0.95,2,regression_true_curves,webinars,reps,0.579275,2.02344,0.540298,1.99612,Test first,Test first
+0.95,2,regression_true_curves,webinars,email,0.566933,2.78256,0.542999,0.918935,Test first,Test first
+0.95,2,regression_true_curves,webinars,congresses,0.503816,0.119479,0.471898,0.086115,Test first,Test first
+0.95,2,regression_true_curves,webinars,display,0.625357,4.19102,0.596131,4.00428,Test first,Test first
+0.95,2,regression_true_curves,congresses,reps,0.556553,1.17048,0.508264,0.896054,Test first,Test first
+0.95,2,regression_true_curves,congresses,email,0.564868,1.9296,0.531359,-0.181134,Test first,Test first
+0.95,2,regression_true_curves,congresses,webinars,0.437182,-1.46114,0.395,-1.98039,Test first,Test first
+0.95,2,regression_true_curves,congresses,display,0.667839,3.33806,0.619436,2.90421,Test first,Test first
+0.95,2,regression_true_curves,display,reps,0.367888,-3.4475,0.331679,-3.37253,Hold,Hold
+0.95,2,regression_true_curves,display,email,0.436833,-2.68838,0.41366,-4.44972,Test first,Test first
+0.95,2,regression_true_curves,display,webinars,0.282276,-6.07912,0.251198,-6.24898,Hold,Hold
+0.95,2,regression_true_curves,display,congresses,0.263024,-5.35146,0.225928,-5.28254,Hold,Hold

@@ -1,0 +1,6 @@
+number,prediction,result,evidence
+1,The regression's gap grows with overlap,right,"gap of 13.1, 17.9, 28.1, 41.7 points"
+2,"The Bayesian model has a smaller gap, but acts less",right,"gap 3.5 against 28.1 points, acts in 23% against 70%"
+3,Tuned thresholds keep the actual error near 10% on fresh companies,right,regression at 0: 11.3% wrong (7.3% to 16.4%); regression at 0.5: 3.4% wrong (0.4% to 11.7%); bayes at 0: 7.2% wrong (4.1% to 11.7%); bayes at 0.5: 1.1% wrong (0.0% to 6.0%); regression_true_curves at 0: 6.5% wrong (3.5% to 10.8%); regression_true_curves at 0.5: 5.3% wrong (2.2% to 10.6%)
+4,"Hidden demand breaks both models, even with tuned thresholds",right,regression at 0.5: 24.5% wrong (16.2% to 34.4%); bayes at 0.5: 19.7% wrong (13.4% to 27.4%)
+5,A confident wrong prior breaks the Bayesian model,right,bayes at 0.5: 28.3% wrong (22.8% to 34.3%)
